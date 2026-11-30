@@ -7,7 +7,7 @@ git+https://github.com/cesaralba/CAPcore-python@202512
 ConfigArgParse>=1.10.2
 
 lxml>=6.1.3
-babel==2.18.0
+babel==2.19.0
 
 pandas>=3.1.1
 
@@ -25,15 +25,15 @@ matplotlib>=3.11.2
 cycler==0.12.1
 pyparsing>=3.3.3
 kiwisolver>=1.5.1
-packaging>=26.3
+packaging>=26.4
 python-dateutil>=4.0.0
 
 Unidecode==1.4.0
 
-XlsxWriter>=3.3.2
+XlsxWriter>=3.3.4
 
 pillow>=13.0.0
-reportlab>=5.1.0
+reportlab>=5.1.2
 
 #Dependencias (añadidas por vulnerabilidades detectadas)
 fonttools>=4.69.1
