@@ -33,7 +33,7 @@ Unidecode==1.4.0
 XlsxWriter>=3.3.4
 
 pillow>=13.0.0
-reportlab>=5.1.0
+reportlab>=5.1.2
 
 #Dependencias (añadidas por vulnerabilidades detectadas)
 fonttools>=4.68.0
