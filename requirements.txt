@@ -23,7 +23,7 @@ pillow>=13.0.0
 contourpy>=1.4.0
 matplotlib>=3.11.2
 cycler==0.12.1
-pyparsing>=3.3.3
+pyparsing>=3.3.4
 kiwisolver>=1.5.1
 packaging>=26.4
 python-dateutil>=4.0.0
